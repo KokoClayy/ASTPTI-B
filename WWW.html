@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TTS ASISTEN DOSEN PTI B</title>
+</head>
+<body>
+
+    <center>
+        <h1>TTS ASISTEN DOSEN PTI B</h1>
+        <h3>Fakultas Teknologi Informasi</h3>
+        <h4>Program Studi Informatika</h4>
+    </center>
+    <hr>
+
+    <p><b>Dosen Pengampu:</b></p>
+    <p>Nama:</p>
+    <p>NIM:</p>
+
+    <hr>
+    <h3><center>Form Login dan Register</center></h3>
+
+    
+    <form action="login.html" method="get">
+        <center>
+        <table border="1" cellpadding="5" cellspacing="0" width="350">
+            <tr>
+                <th colspan="2">Form Login</th>
+            </tr>
+            <tr>
+                <td>Username</td>
+                <td><input type="text" name="username" placeholder="Masukkan username" required></td>
+            </tr>
+            <tr>
+                <td>Password</td>
+                <td><input type="password" name="password" placeholder="Masukkan password" required></td>
+            </tr>
+            <tr>
+                <td>Ingat Saya</td>
+                <td><input type="checkbox" name="remember"> Ya</td>
+            </tr>
+            <tr align="center">
+                <td colspan="2">
+                    <input type="submit" value="Login">
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+        </table>
+        </center>
+    </form>
+
+    <br>
+
+    
+    <form action="register.html" method="get">
+        <center>
+        <table border="1" cellpadding="5" cellspacing="0" width="350">
+            <tr>
+                <th colspan="2">Form Register</th>
+            </tr>
+            <tr>
+                <td>Nama Lengkap</td>
+                <td><input type="text" name="nama" placeholder="Nama lengkap" required></td>
+            </tr>
+            <tr>
+                <td>Email</td>
+                <td><input type="email" name="email" placeholder="contoh@email.com" required></td>
+            </tr>
+            <tr>
+                <td>Username</td>
+                <td><input type="text" name="reg_username" placeholder="Buat username" required></td>
+            </tr>
+            <tr>
+                <td>Password</td>
+                <td><input type="password" name="reg_password" placeholder="Buat password" required></td>
+            </tr>
+            <tr>
+                <td>Jenis Kelamin</td>
+                <td>
+                    <input type="radio" name="jk" value="Laki-laki" required> Laki-laki
+                    <input type="radio" name="jk" value="Perempuan"> Perempuan
+                </td>
+            </tr>
+            <tr>
+                <td>Asal Fakultas</td>
+                <td>
+                    <select name="fakultas" required>
+                        <option value="">-- Pilih Fakultas --</option>
+                        <option>FTI</option>
+                        <option>FBS</option>
+                        <option>FE</option>
+                        <option>FH</option>
+                    </select>
+                </td>
+            </tr>
+            <tr align="center">
+                <td colspan="2">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+        </table>
+        </center>
+    </form>
+
+    <br><hr>
+    <center> 2025 Fakultas Teknologi Informasi - UKSW</center>
+
+</body>
+</html>
